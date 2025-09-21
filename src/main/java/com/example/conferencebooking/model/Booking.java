@@ -16,4 +16,5 @@ public class Booking {
     private String userName;
     private LocalDateTime startTime;
     private LocalDateTime endTime;
+    private String roomName; // add this field
 }
